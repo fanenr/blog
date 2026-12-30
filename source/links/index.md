@@ -6,13 +6,6 @@ toc:
   enable: false
 ---
 
-&emsp;&emsp;以下是本站的友情链接：
-
-{% lg %}
-exiler's Blog | https://lgq007.github.io | Code builds world ! | https://lgq007.github.io/images/avatar.gif
-% Name | Url | Brief | Avatar
-{% endlg %}
-
 &emsp;&emsp;申请或互换友链请留言或发邮件，申请格式：
 
 {% note success no-icon %}
