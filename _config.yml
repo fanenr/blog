@@ -1,94 +1,103 @@
 # Site
-keywords:
-timezone:
-description:
-author: Arthur
-language: zh-CN
 title: "Arthur's Blog"
 subtitle: 'just a blog'
+author: Arthur
+language: zh-CN
 
 # URL
-permalink: :title/
-permalink_defaults:
 url: https://arthur63.cc/
-pretty_urls:
-  trailing_html: true
-  trailing_index: true
-
-# Directory
-skip_render:
-tag_dir: tags
-i18n_dir: :lang
-source_dir: source
-public_dir: public
-archive_dir: archives
-category_dir: categories
-code_dir: downloads/code
+permalink: :title/
 
 # Writing
-future: true
-titlecase: false
-filename_case: 0
-render_drafts: false
-relative_link: false
-default_layout: post
 post_asset_folder: true
-new_post_name: :title.md
-external_link:
-  enable: true
-  field: site
-  exclude: ''
 
-# Codeblock
+# Code block
 syntax_highlighter: prismjs
-
-highlight:
-  enable: false
-
 prismjs:
-  enable: true
   preprocess: false
-  line_number: true
-  line_threshold: 0
   tab_replace: '    '
 
-# Home page setting
+# Home page
 index_generator:
-  path: ''
-  per_page: 10
   order_by: -updated
-
-# Category & Tag
-tag_map:
-category_map:
-default_category: uncategorized
-
-# Metadata elements
-meta_generator: true
-
-# Date / Time format
-time_format: HH:mm:ss
-updated_option: 'mtime'
-date_format: YYYY-MM-DD
-
-# Pagination
-per_page: 10
-pagination_dir: page
-
-# Include / Exclude files
-ignore:
-include:
-exclude:
 
 # Theme
 theme: next
+theme_config:
+  minify: true
+  scheme: Gemini
+  darkmode: true
+
+  menu:
+    home: / || fa fa-home
+    about: /about/ || fa fa-user
+    tags: /tags/ || fa fa-tags
+    categories: /categories/ || fa fa-th
+    archives: /archives/ || fa fa-archive
+    links: /links/ || fa fa-link
+  menu_settings:
+    badges: true
+
+  avatar:
+    url: /images/avatar.png
+  toc:
+    number: false
+  footer:
+    icon:
+      animated: true
+  back2top:
+    scrollpercent: true
+
+  creative_commons:
+    post: true
+  post_edit:
+    enable: true
+    url: https://github.com/fanenr/blog/edit/master/source/
+  github_banner:
+    enable: true
+    permalink: https://github.com/fanenr
+
+  preconnect: true
+  mobile_layout_economy: true
+  codeblock:
+    theme:
+      light: github
+      dark: github-dark
+    prism:
+      light: prism-solarizedlight
+      dark: prism-tomorrow
+    copy_button:
+      enable: true
+    fold:
+      enable: true
+  font:
+    enable: true
+    global:
+      family: Noto Sans SC
+      size: 1
+    codes:
+      family: Roboto Mono
+
+  note:
+    style: modern
+
+  pjax: true
+  fancybox: true
+  lazyload: true
+  quicklink:
+    enable: true
+
+  comments:
+    active: disqus
+  disqus:
+    enable: true
+    shortname: arthur63
+  local_search:
+    enable: true
 
 # Search
 search:
-  field: post
   format: html
-  limit: 10000
-  path: search.json
 
 # Markdown-it
 markdown:
@@ -99,4 +108,3 @@ markdown:
     - name: '@renbaoshuo/markdown-it-katex'
       options:
         skipDelimitersCheck: true
-

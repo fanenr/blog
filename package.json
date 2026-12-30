@@ -1,28 +1,30 @@
 {
   "name": "blog",
-  "version": "0",
+  "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "hexo generate"
+    "clean": "hexo clean",
+    "build": "hexo clean && hexo generate",
+    "server": "hexo server"
   },
   "hexo": {
-    "version": "8.0.0"
+    "version": "8.1.2"
   },
   "dependencies": {
-    "css": "latest",
-    "hexo": "latest",
-    "pjax": "latest",
-    "hexo-server": "latest",
-    "hexo-theme-next": "latest",
-    "hexo-waline-next": "latest",
-    "hexo-generator-tag": "latest",
-    "hexo-generator-index": "latest",
-    "hexo-generator-archive": "latest",
-    "hexo-generator-category": "latest",
-    "hexo-generator-searchdb": "latest",
-    "hexo-renderer-ejs": "latest",
-    "hexo-renderer-stylus": "latest",
-    "hexo-renderer-markdown-it": "latest",
-    "@renbaoshuo/markdown-it-katex": "latest"
+    "@renbaoshuo/markdown-it-katex": "^2.0.2",
+    "hexo": "^8.1.2",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-index": "^4.0.0",
+    "hexo-generator-searchdb": "^1.5.0",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-markdown-it": "^7.1.1",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-server": "^3.0.0",
+    "hexo-theme-next": "^8.29.1",
+    "markdown-it-footnote": "^4.2.0",
+    "markdown-it-sub": "^2.0.0",
+    "markdown-it-sup": "^2.0.0"
   }
 }
