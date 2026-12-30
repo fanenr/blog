@@ -18,7 +18,7 @@ exiler's Blog | https://lgq007.github.io | Code builds world ! | https://lgq007.
 {% note success no-icon %}
 #### 友链申请格式
 站名：Arthur\'s Blog
-地址：https://arthur63.top
+地址：https://arthur63.cc
 简介：just a blog
-头像：https://arthur63.top/images/avatar.png
+头像：https://arthur63.cc/images/avatar.png
 {% endnote %}
